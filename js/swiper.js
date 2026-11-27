@@ -107,7 +107,7 @@ const swiper3 = new Swiper('.swiper3', {
   spaceBetween: 0,
   loop: true,
   speed: 500,
-  centeredSlides: true,
+  centeredSlides: false,
   // El resto de tu configuración
   pagination: {
     el: '.swiper3 .swiper-pagination',
